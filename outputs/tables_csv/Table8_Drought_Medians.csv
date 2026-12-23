@@ -1,0 +1,25 @@
+Period,Index,PET_Method,Freq_per_30yr,Duration_mo,Severity_Capped,Months_pct
+ERA5-Land (1985-2014),SPEI-1,Thornthwaite,41.0,1.3,0.6,14.7
+ERA5-Land (1985-2014),SPEI-3,Thornthwaite,31.2,2.2,1.1,18.7
+ERA5-Land (1985-2014),SPEI-12,Thornthwaite,13.4,4.9,3.4,18.3
+ERA5-Land (1985-2014),SPEI-12,Hargreaves-Samani,14.4,4.5,3.0,18.1
+ERA5-Land (1985-2014),SPI-3,Precipitation only,27.2,2.0,1.0,15.4
+ERA5-Land (1985-2014),SPI-12,Precipitation only,13.4,4.8,2.2,18.1
+CMIP6 Historical (1985-2014),SPEI-1,Thornthwaite,50.5,1.3,0.5,16.8
+CMIP6 Historical (1985-2014),SPEI-3,Thornthwaite,27.2,2.4,1.3,17.8
+CMIP6 Historical (1985-2014),SPEI-12,Thornthwaite,11.9,5.4,3.2,18.6
+CMIP6 Historical (1985-2014),SPEI-12,Hargreaves-Samani,13.4,4.8,3.0,17.0
+CMIP6 Historical (1985-2014),SPI-3,Precipitation only,30.2,2.0,1.0,16.4
+CMIP6 Historical (1985-2014),SPI-12,Precipitation only,13.4,4.3,2.1,17.4
+SSP2-4.5,SPEI-1,Thornthwaite,70.5,2.4,1.7,43.1
+SSP2-4.5,SPEI-3,Thornthwaite,36.3,4.5,4.3,48.1
+SSP2-4.5,SPEI-12,Thornthwaite,18.1,11.9,13.1,62.5
+SSP2-4.5,SPEI-12,Hargreaves-Samani,15.7,12.4,13.5,59.6
+SSP2-4.5,SPI-3,Precipitation only,37.8,2.4,1.4,23.5
+SSP2-4.5,SPI-12,Precipitation only,18.1,6.2,4.3,35.4
+SSP5-8.5,SPEI-1,Thornthwaite,71.2,2.7,2.2,50.4
+SSP5-8.5,SPEI-3,Thornthwaite,39.3,5.8,5.5,62.4
+SSP5-8.5,SPEI-12,Thornthwaite,7.8,36.8,45.0,85.5
+SSP5-8.5,SPEI-12,Hargreaves-Samani,11.0,24.4,28.6,79.7
+SSP5-8.5,SPI-3,Precipitation only,45.4,2.7,1.6,34.5
+SSP5-8.5,SPI-12,Precipitation only,20.4,10.5,7.3,54.0

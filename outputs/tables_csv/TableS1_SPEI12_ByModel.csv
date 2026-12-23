@@ -1,0 +1,37 @@
+Model,Period,Index,PET_Method,Freq_per_30yr,Mean_Duration_mo,Mean_Severity_Capped,Months_in_Drought_pct
+CNRM-CM6-1,Historical (1985-2014),SPEI-12,Thornthwaite,20.6,3.0,2.0,17.5
+CNRM-CM6-1,Historical (1985-2014),SPEI-12,Hargreaves-Samani,19.6,3.1,2.0,16.9
+EC-Earth3,Historical (1985-2014),SPEI-12,Thornthwaite,9.3,7.8,4.9,20.1
+EC-Earth3,Historical (1985-2014),SPEI-12,Hargreaves-Samani,13.4,4.4,3.1,16.3
+GFDL-ESM4,Historical (1985-2014),SPEI-12,Thornthwaite,8.3,8.0,5.8,18.3
+GFDL-ESM4,Historical (1985-2014),SPEI-12,Hargreaves-Samani,8.3,7.5,5.4,17.2
+IPSL-CM6A-LR,Historical (1985-2014),SPEI-12,Thornthwaite,10.3,6.6,3.8,18.9
+IPSL-CM6A-LR,Historical (1985-2014),SPEI-12,Hargreaves-Samani,13.4,5.3,2.9,19.8
+MPI-ESM1-2-HR,Historical (1985-2014),SPEI-12,Thornthwaite,19.6,3.5,1.7,18.9
+MPI-ESM1-2-HR,Historical (1985-2014),SPEI-12,Hargreaves-Samani,17.5,3.5,2.0,17.2
+MRI-ESM2-0,Historical (1985-2014),SPEI-12,Thornthwaite,13.4,4.2,2.7,15.8
+MRI-ESM2-0,Historical (1985-2014),SPEI-12,Hargreaves-Samani,10.3,5.2,3.7,14.9
+CNRM-CM6-1,SSP2-4.5,SPEI-12,Thornthwaite,18.9,10.2,10.7,53.7
+CNRM-CM6-1,SSP2-4.5,SPEI-12,Hargreaves-Samani,20.4,8.9,9.1,50.7
+EC-Earth3,SSP2-4.5,SPEI-12,Thornthwaite,12.6,23.5,25.7,82.1
+EC-Earth3,SSP2-4.5,SPEI-12,Hargreaves-Samani,7.9,33.6,36.3,73.4
+GFDL-ESM4,SSP2-4.5,SPEI-12,Thornthwaite,26.7,5.8,3.8,42.8
+GFDL-ESM4,SSP2-4.5,SPEI-12,Hargreaves-Samani,29.9,4.7,3.3,38.9
+IPSL-CM6A-LR,SSP2-4.5,SPEI-12,Thornthwaite,14.1,22.8,24.3,89.5
+IPSL-CM6A-LR,SSP2-4.5,SPEI-12,Hargreaves-Samani,15.7,19.5,21.3,85.2
+MPI-ESM1-2-HR,SSP2-4.5,SPEI-12,Thornthwaite,18.9,13.6,15.4,71.2
+MPI-ESM1-2-HR,SSP2-4.5,SPEI-12,Hargreaves-Samani,15.7,15.7,17.9,68.6
+MRI-ESM2-0,SSP2-4.5,SPEI-12,Thornthwaite,17.3,9.3,7.3,44.5
+MRI-ESM2-0,SSP2-4.5,SPEI-12,Hargreaves-Samani,15.7,9.1,6.5,39.7
+CNRM-CM6-1,SSP5-8.5,SPEI-12,Thornthwaite,6.3,45.8,59.2,79.9
+CNRM-CM6-1,SSP5-8.5,SPEI-12,Hargreaves-Samani,11.0,25.7,32.8,78.6
+EC-Earth3,SSP5-8.5,SPEI-12,Thornthwaite,9.4,34.0,42.2,89.1
+EC-Earth3,SSP5-8.5,SPEI-12,Hargreaves-Samani,12.6,23.1,25.9,80.8
+GFDL-ESM4,SSP5-8.5,SPEI-12,Thornthwaite,12.6,25.4,27.1,88.6
+GFDL-ESM4,SSP5-8.5,SPEI-12,Hargreaves-Samani,18.9,17.2,17.8,90.0
+IPSL-CM6A-LR,SSP5-8.5,SPEI-12,Thornthwaite,3.1,111.5,138.7,97.4
+IPSL-CM6A-LR,SSP5-8.5,SPEI-12,Hargreaves-Samani,6.3,53.5,66.5,93.4
+MPI-ESM1-2-HR,SSP5-8.5,SPEI-12,Thornthwaite,6.3,39.5,47.8,69.0
+MPI-ESM1-2-HR,SSP5-8.5,SPEI-12,Hargreaves-Samani,11.0,23.0,27.2,70.3
+MRI-ESM2-0,SSP5-8.5,SPEI-12,Thornthwaite,11.0,27.0,29.0,82.5
+MRI-ESM2-0,SSP5-8.5,SPEI-12,Hargreaves-Samani,9.4,29.3,30.1,76.9

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.env
+data/*.nc
+data/cmip6_historical/*.nc
+data/cmip6_future/*.nc

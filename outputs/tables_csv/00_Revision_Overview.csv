@@ -1,0 +1,9 @@
+Item,Verified_Value
+Basin & Grid Domain,HydroBASINS polygon = 3616.8 km2; 62 intersecting 0.08983 deg cells = 5073.4 km2 (3423.0 km2 overlap)
+"Point 1: GEV Shape Parameter (1985-2014, N=30)","Coles (2001) xi_obs = +0.182 (SE = 0.168); mu = 20.62 mm, sigma = 7.86 mm; P100 = 77.3 mm (95% CI: 42.0-125.6 mm)"
+Point 2: Symmetric Shape Sensitivity (Table 11),"SSP2-4.5: -1.2% (xi_obs), +6.8% (xi-1SE), -4.9% (xi+1SE) | SSP5-8.5: -12.2% (xi_obs), -8.4% (xi-1SE), -17.5% (xi+1SE)"
+Point 3: Like-for-Like Mean Rainfall Change (Table 6),SSP2-4.5: -9.5% | SSP5-8.5: -24.9% (vs each model's own 1985-2014 run)
+Point 3: Like-for-Like ETCCDI RX1day & R95p (Table 9),"RX1day: +9.6% (SSP2-4.5), -4.8% (SSP5-8.5) | R95p: -5.2% & -25.1%"
+Point 6: Boutoutaou Baseline Test & Scaled 95% CIs,"Baseline Tell formula = 106.3 mm (62-cell = 106.1 mm) vs 77.3 mm areal GEV; Scaled dP100 = -4.9% [-12.0, +2.4] (SSP2-4.5) and -13.3% [-19.9, -5.9] (SSP5-8.5)"
+Point 7: Capped Drought & Dual Compound Events (SPEI-3 vs SPI-3),"SPEI/SPI capped at [-2.33, +2.33]; Compound LMF (SPEI-3): 8.5 (SSP2-4.5) & 11.9 (SSP5-8.5) vs Compound LMF (SPI-3): 6.2 (SSP2-4.5) & 10.4 (SSP5-8.5)"
+Point 8: Fu-Budyko Runoff & Fixed-PET Elasticity (Table 15),"Thornthwaite dQ = -36.2% & -60.9% (fixed-PET eps_P = 2.33 & 2.06; analytical 2.48) | Hargreaves-Samani base Q = 25.9 mm/yr, dQ = -30.5% & -57.7% (fixed-PET eps_P = 2.39 & 2.09; analytical 2.56)"

@@ -1,0 +1,13 @@
+Model,Variable,Mean_Scale_or_Shift,Val_2001_2014_Bias,Val_2001_2014_RMSE,P95_Error_pct,P99_Error_pct,PostBC_1985_2014_Bias,Raw_NEX_GDDP_Ann_P_mm_yr,Val_Bias_pct_of_Mean
+CNRM-CM6-1,Precip (mm/day),1.2368,-0.136,4.38,5.0,1.3,-0.0483,336.0,-12.0
+CNRM-CM6-1,Temp (C),0.602,0.127,3.86,,,0.0,,
+EC-Earth3,Precip (mm/day),1.097,-0.106,4.48,4.0,5.9,-0.0096,378.8,-9.3
+EC-Earth3,Temp (C),0.538,1.041,3.93,,,0.0,,
+GFDL-ESM4,Precip (mm/day),1.2006,-0.272,4.12,8.2,13.3,-0.0149,346.1,-23.9
+GFDL-ESM4,Temp (C),0.691,0.551,3.94,,,0.0,,
+IPSL-CM6A-LR,Precip (mm/day),1.2638,-0.207,4.21,1.2,0.5,-0.0148,328.8,-18.2
+IPSL-CM6A-LR,Temp (C),0.536,0.134,3.97,,,0.0,,
+MPI-ESM1-2-HR,Precip (mm/day),1.1911,-0.222,4.19,4.9,14.4,-0.0085,348.9,-19.5
+MPI-ESM1-2-HR,Temp (C),0.784,0.197,3.91,,,0.0,,
+MRI-ESM2-0,Precip (mm/day),1.1671,-0.346,4.15,13.1,0.8,-0.0062,356.1,-30.4
+MRI-ESM2-0,Temp (C),0.709,0.386,4.03,,,0.0,,
