@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Projected extreme rainfall and drought in the Wadi Mekerra basin, Algeria, from bias-corrected CMIP6 projections and short-record GEV analysis"
+title: "Projected extreme rainfall, drought, compound hot–dry events and water yield in the Wadi Mekerra basin, Algeria"
 message: "If you use this code or dataset, please cite this repository and the accompanying article."
 type: software
 authors:
@@ -9,7 +9,7 @@ authors:
     affiliation: "Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria"
   - family-names: "Ammari"
     given-names: "Abdelhadi"
-    affiliation: "GEE Research Laboratory, National Higher School of Hydraulics (ENSH), Blida, Algeria"
+    affiliation: "Department of Hydraulic Engineering, GEE Research Laboratory, National Higher School of Hydraulics (ENSH), Blida, Algeria"
   - family-names: "Mahdi"
     given-names: "Alrashid"
     affiliation: "Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria"

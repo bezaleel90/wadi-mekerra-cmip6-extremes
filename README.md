@@ -5,9 +5,9 @@
 
 Official reproducible code, basin datasets, and verified analysis workbook for Manuscript **HWR-26090314** (*Hydrology and Water Resources*):
 
-> **Projected extreme rainfall and drought in the Wadi Mekerra basin, Algeria, from bias-corrected CMIP6 projections and short-record GEV analysis**  
+> **Projected extreme rainfall, drought, compound hot–dry events and water yield in the Wadi Mekerra basin, Algeria**  
 > **Wallelgn Melese**\*, Abdelhadi Ammari, Alrashid Mahdi, Mousab Osman, and Amina Balla  
-> *Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria; GEE Research Laboratory, National Higher School of Hydraulics (ENSH), Blida, Algeria*  
+> *Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria; Department of Hydraulic Engineering, GEE Research Laboratory, National Higher School of Hydraulics (ENSH), Blida, Algeria*  
 > \*Corresponding author: `wallelgn.tema@student.pauwes.dz`
 
 ---
@@ -74,7 +74,7 @@ python src/generate_v4_publication_figures.py
 ```bibtex
 @article{melese2026wadimekerra,
   author  = {Melese, Wallelgn and Ammari, Abdelhadi and Mahdi, Alrashid and Osman, Mousab and Balla, Amina},
-  title   = {Projected extreme rainfall and drought in the Wadi Mekerra basin, Algeria, from bias-corrected CMIP6 projections and short-record GEV analysis},
+  title   = {Projected extreme rainfall, drought, compound hot--dry events and water yield in the Wadi Mekerra basin, Algeria},
   journal = {Hydrology and Water Resources},
   year    = {2026},
   note    = {Manuscript ID: HWR-26090314}
