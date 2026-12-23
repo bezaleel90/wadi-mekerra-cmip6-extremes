@@ -16,6 +16,9 @@ authors:
   - family-names: "Balla"
     given-names: "Amina"
     affiliation: "Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria"
+  - family-names: "Ammari"
+    given-names: "Abdelhadi"
+    affiliation: "GEE Research Laboratory, National Higher School of Hydraulics (ENSH), Blida, Algeria"
 license: MIT
 date-released: "2026-12-23"
 keywords:

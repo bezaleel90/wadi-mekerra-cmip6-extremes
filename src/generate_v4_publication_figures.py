@@ -1,6 +1,6 @@
 """
 Author: Wallelgn Melese (wallelgn.tema@student.pauwes.dz)
-Co-authors: Alrashid Mahdi, Mousab Osman, Amina Balla
+Co-authors: Alrashid Mahdi, Mousab Osman, Amina Balla, Abdelhadi Ammari
 Institution: Pan African University Institute for Water and Energy Sciences (PAUWES), Tlemcen, Algeria
 Manuscript: HWR-26090314 (Hydrology and Water Resources)
 License: MIT
