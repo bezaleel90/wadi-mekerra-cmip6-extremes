@@ -1,12 +1,12 @@
 Model,Period,Q_Th_CellAvg_mm_yr,dQ_Th_CellAvg_pct,Q_Th_Lumped_mm_yr,dQ_Th_Lumped_pct,Eps_P_Th_FixedPET,Q_Hg_CellAvg_mm_yr,dQ_Hg_CellAvg_pct,Q_Hg_Lumped_mm_yr,dQ_Hg_Lumped_pct,Eps_P_Hg_FixedPET,Q100_Boutoutaou_AMC2_mm,Q100_Boutoutaou_AMC1_Dry_mm,Q100_DirectFixed_AMC2_mm
 ERA5-Land,Baseline (1985-2014),52.5,,51.4,,2.48,25.9,,25.3,,2.56,29.5,10.6,
-CNRM-CM6-1,Historical (1985-2014),47.2,,46.2,,2.49,23.4,,22.9,,2.56,,,
-EC-Earth3,Historical (1985-2014),51.6,,50.4,,2.48,25.7,,25.0,,2.56,,,
-GFDL-ESM4,Historical (1985-2014),50.8,,49.8,,2.48,25.3,,24.7,,2.56,,,
-IPSL-CM6A-LR,Historical (1985-2014),50.9,,49.9,,2.48,25.3,,24.7,,2.56,,,
-MPI-ESM1-2-HR,Historical (1985-2014),51.6,,50.5,,2.48,25.7,,25.1,,2.56,,,
-MRI-ESM2-0,Historical (1985-2014),51.8,,50.8,,2.48,25.8,,25.2,,2.56,,,
-Six-model median,Historical (1985-2014),51.2,,50.1,,2.48,25.5,,24.9,,2.56,,,
+CNRM-CM6-1,Historical (1985-2014),47.2,,46.2,,2.49,23.4,,22.9,,2.56,,,37.0
+EC-Earth3,Historical (1985-2014),51.6,,50.4,,2.48,25.7,,25.0,,2.56,,,23.0
+GFDL-ESM4,Historical (1985-2014),50.8,,49.8,,2.48,25.3,,24.7,,2.56,,,20.9
+IPSL-CM6A-LR,Historical (1985-2014),50.9,,49.9,,2.48,25.3,,24.7,,2.56,,,36.7
+MPI-ESM1-2-HR,Historical (1985-2014),51.6,,50.5,,2.48,25.7,,25.1,,2.56,,,32.5
+MRI-ESM2-0,Historical (1985-2014),51.8,,50.8,,2.48,25.8,,25.2,,2.56,,,44.4
+Six-model median,Historical (1985-2014),51.2,,50.1,,2.48,25.5,,24.9,,2.56,,,34.6
 CNRM-CM6-1,SSP2-4.5,36.7,-22.2,35.9,-22.3,2.43,19.3,-17.8,18.8,-17.8,2.5,28.3,9.9,32.4
 EC-Earth3,SSP2-4.5,25.7,-50.2,25.1,-50.2,2.24,14.6,-43.2,14.2,-43.2,2.28,25.3,8.3,33.8
 GFDL-ESM4,SSP2-4.5,40.6,-20.2,39.7,-20.3,2.42,21.2,-16.1,20.8,-16.0,2.51,28.3,9.9,44.5
